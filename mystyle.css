@@ -36,6 +36,11 @@ p.subtitle{
     text-align: center;
 }
 
+p.italics{
+    font-style: italic;
+    font-size: 90%;
+    }
+
 li{
     margin:5px;
 }
@@ -47,6 +52,11 @@ a{
 figcaption{
     text-align: center;
     font-family: "Roboto", Verdana, sans-serif;
+}
+
+figcaption.blog{
+    font-style: italic;
+    font-size: 85%;
 }
 
 hr{
@@ -63,6 +73,15 @@ img.baked_good{
 
 img#portrait{
     width:40vw;
+}
+
+img.blog{
+    display: block;
+    margin: auto;
+    padding-top: 10px;
+    width:50vw;
+    height:33vw;
+
 }
 
 #resume{
